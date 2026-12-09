@@ -24,12 +24,11 @@
  * <http://resources.spinalcom.com/licenses.pdf>.
  */
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.logMessage = void 0;
+exports.logMessage = logMessage;
 // Logging function
 function logMessage(message) {
     if (process.env.ADVANCED_LOGGING === 'true') {
         console.log(message);
     }
 }
-exports.logMessage = logMessage;
 //# sourceMappingURL=utils.js.map
